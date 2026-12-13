@@ -1,0 +1,41 @@
+# Фото, рабочие записи, сравнения и архивные версии
+/local/
+
+# Старые пути при переносе файлов из предыдущих версий
+/фото/
+/служебное/
+/ЗАМЕТКИ.md
+/картинки/
+/export/*.a3d
+/export/*.m3d
+/export/renders/
+/export/drawings/*.png
+/docs/img/
+Raspberry Pi 4 - чертёж RP-008343-DS-1.*
+сравнение_*.jpg
+
+# Только виды, которые создаёт render_docs.py
+/docs/images/renders/*
+!/docs/images/renders/рендер_*.png
+!/docs/images/renders/плата_расширения_*.png
+!/docs/images/renders/pi4_угол.png
+
+# Блокировки и резервные копии КОМПАСа
+~$*
+*.bak
+*.tmp
+*.a3d~
+*.m3d~
+*.cdw~
+
+# Локальная среда разработки
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
