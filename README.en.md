@@ -1,55 +1,69 @@
-# Raspberry Pi 4 + 4G expansion board + Quectel EP06-E
+# 3D model of a Raspberry Pi 4 with a 4G expansion board
 
 [Русский](README.md) · **English**
 
-A 3D model for enclosure design. Use it to position mounting holes, lay out connector openings and check the clearance between the CPU heatsink, fan and lid.
+The model shows a Raspberry Pi 4 Model B assembled with a 4G expansion board and a Quectel EP06-E LTE module. Four brass standoffs connect the two boards. The LTE module sits in the Mini PCIe slot on top of the 4G board.
 
-**[Download STEP](https://github.com/KillmeNull/raspberry-pi-4-lte-3d/releases/download/v1.0.0/raspberry-pi-4-lte.step)** · [PDF and PNG drawings (ZIP)](https://github.com/KillmeNull/raspberry-pi-4-lte-3d/releases/download/v1.0.0/raspberry-pi-4-lte-drawings.zip) · [KOMPAS-3D (ZIP)](https://github.com/KillmeNull/raspberry-pi-4-lte-3d/releases/download/v1.0.0/raspberry-pi-4-lte-kompas.zip) · [Measurements](docs/MEASUREMENTS.md) · [Renders](docs/images/renders/)
+<p align="center">
+  <a href="docs/images/renders/рендер_угол_SMA_HDMI.png"><img src="docs/images/renders/рендер_угол_SMA_HDMI.png" width="560" alt="Brass standoffs support the 4G expansion board above the Raspberry Pi 4. Two SMA antenna connectors project to the left."></a><br>
+  <em>View of the assembly showing the SMA antenna connectors and micro-HDMI ports.</em><br>
+  <a href="docs/images/renders/">More views</a>
+</p>
 
-![4G expansion board and Quectel module above the Pi, viewed from the SMA and HDMI side](docs/images/renders/рендер_угол_SMA_HDMI.png)
+## How to use the model
 
-## Open the model
+Download the STEP file to open the assembly in another CAD application. Choose the KOMPAS-3D archive to work with the original parts. You can view the drawings without CAD software.
 
-- **Other CAD applications** can import [raspberry-pi-4-lte.step](export/raspberry-pi-4-lte.step). It contains the full 17-component assembly in millimetres.
-- **KOMPAS-3D** users can extract the [native model package](https://github.com/KillmeNull/raspberry-pi-4-lte-3d/releases) or use **Code → Download ZIP**. Open the [main assembly](cad/Стек%20Pi4%20+%20плата%20расширения.a3d). Keep the [cad directory](cad/) together so the links to its [parts](cad/детали/) stay intact. The model was created in KOMPAS-3D v25 Home.
-- **To change dimensions or regenerate the model**, see the [Python guide](scripts/README.en.md). Viewing the supplied files requires no Python installation.
+| Download | How to open |
+|---|---|
+| [STEP assembly](https://github.com/KillmeNull/raspberry-pi-4-lte-3d/releases/download/v1.0.0/raspberry-pi-4-lte.step) | Import the [17-component assembly](export/raspberry-pi-4-lte.step) into your CAD application. If prompted for units, select millimetres. |
+| [KOMPAS-3D (ZIP)](https://github.com/KillmeNull/raspberry-pi-4-lte-3d/releases/download/v1.0.0/raspberry-pi-4-lte-kompas.zip) | Extract the entire archive. Open [Стек Pi4 + плата расширения.a3d](cad/Стек%20Pi4%20+%20плата%20расширения.a3d) in the `cad` folder. Keep the folder structure intact so the assembly can locate its parts. |
+| [Drawings (ZIP)](https://github.com/KillmeNull/raspberry-pi-4-lte-3d/releases/download/v1.0.0/raspberry-pi-4-lte-drawings.zip) | Extract the archive. You can open each of the five sheets as a [PDF](export/drawings/) or [PNG](docs/images/drawings/). |
 
-## Key dimensions
+The model was built in KOMPAS-3D v25 Home. To change dimensions and rebuild the assembly, follow the [guide to the Python scripts](scripts/README.en.md).
+
+## Measurements and drawings
+
+**[MEASUREMENTS.md — how the model was built](docs/MEASUREMENTS.md)**
+
+The guide covers the entire process from measurements and photographs of the device to the finished assembly and drawings. It explains how the measurements were used to position components, how Python scripts built the model in KOMPAS-3D and how the author checked each part against the original hardware.
+
+### Key dimensions
 
 | Feature | Model dimension |
 |---|---:|
-| Overall length × width × height | **98 × 58.4 × 35.1 mm** |
-| Each PCB | 85 × 56 mm |
-| Mounting hole spacing | 58 × 49 mm |
-| M2.5 standoff length | 16.6 mm |
-| CPU heatsink to fan clearance | 1.1 mm |
+| **Assembly (length × width × height)** | **98 × 58.4 × 35.1 mm** |
+| Each board (length × width) | 85 × 56 mm |
+| Mounting hole spacing along the length and width | 58 × 49 mm |
+| M2.5 standoff length between boards | 16.6 mm |
+| Clearance between the CPU heatsink and fan | 1.1 mm |
 
-The Raspberry Pi 4 Model B carries four heatsinks. Brass standoffs support a dual-SIM expansion board with two SMA connectors and a 30 mm fan. The Quectel EP06-E fits into the Mini PCIe slot. Dimensions exclude external antennas and cables.
+![View from the micro-HDMI side with the SMA connector on the left, Raspberry Pi ports on the right and a loop of fan wires above the 4G board.](docs/images/renders/рендер_сбоку_HDMI.png)
 
-**Check the fan leads before fitting the lid.** The loop rises 4 mm above the module, reaching 33.6 mm above the underside of the Pi. The microSD slot extends another 1.5 mm below the board.
+*View from the micro-HDMI side. The SMA antenna connectors extend 10 mm past one end of the board. The USB and Ethernet ports extend 3 mm past the other.*
 
-## Drawings
+### Drawings and measurements by component
 
-| Sheet | PDF | Dimensions and notes |
+The [measurement tables](docs/MEASUREMENTS.md#assembly) list the dimensions and coordinates of the components on both boards. The [coordinate diagram](docs/MEASUREMENTS.md#coordinates) shows which edges to measure distances from and which surfaces to use as height references.
+
+| Sheet | PDF drawing | Measurements |
 |---|---|---|
 | 01 | [Assembly](export/drawings/01%20Сборка.pdf) | [Overall dimensions and heights](docs/MEASUREMENTS.md#assembly) |
 | 02 | [Raspberry Pi 4](export/drawings/02%20Raspberry%20Pi%204.pdf) | [Connectors and heatsinks](docs/MEASUREMENTS.md#raspberry-pi-4) |
-| 03 | [Expansion board outline](export/drawings/03%20Плата%20расширения%20-%20контур.pdf) | [Mounting holes](docs/MEASUREMENTS.md#mounting) and [cutouts](docs/MEASUREMENTS.md#4g-board) |
-| 04 | [Expansion board, top](export/drawings/04%20Плата%20расширения%20-%20детали%20сверху.pdf) | [Top components](docs/MEASUREMENTS.md#top-side) and [LTE module](docs/MEASUREMENTS.md#quectel-ep06-e) |
-| 05 | [Expansion board, bottom](export/drawings/05%20Плата%20расширения%20-%20детали%20снизу.pdf) | [Fan and wiring](docs/MEASUREMENTS.md#underside) |
+| 03 | [Expansion board outline](export/drawings/03%20Плата%20расширения%20-%20контур.pdf) | [Mounting holes and standoffs](docs/MEASUREMENTS.md#mounting) |
+| 04 | [Expansion board, top](export/drawings/04%20Плата%20расширения%20-%20детали%20сверху.pdf) | [Connectors and buttons](docs/MEASUREMENTS.md#top-side), [Quectel module](docs/MEASUREMENTS.md#quectel-ep06-e) |
+| 05 | [Expansion board, underside](export/drawings/05%20Плата%20расширения%20-%20детали%20снизу.pdf) | [Fan and wiring](docs/MEASUREMENTS.md#underside) |
 
-All five sheets are available as [PDF](export/drawings/) and [PNG](docs/images/drawings/) with Russian labels. [Native CDW files](cad/чертежи/) cover sheets 02–05.
+### Drawing source files
 
-**Sheet 01.** The height note in the PDF and PNG was corrected outside KOMPAS-3D. The original CDW omitted the fan wire loop from the overall height and is excluded from this release. To create the updated CDW, run the [sheet generator](scripts/README.en.md#sheet-01) with editing enabled in KOMPAS-3D.
+[Native KOMPAS-3D drawings (CDW)](cad/чертежи/) are available for sheets 02–05.
 
-## Accuracy
-
-The model combines the Raspberry Pi mechanical drawing, the module specification and measurements of a single device. Direct measurements have an estimated uncertainty of 0.1–0.3 mm. See the [measurement guide](docs/MEASUREMENTS.md#accuracy) for individual sources and estimates.
-
-Allow at least 0.5 mm around the boards and connectors. Test cable plugs against the cutouts and check the button and port locations on your own board.
+Sheet 01 is available as a [PDF](export/drawings/01%20Сборка.pdf) or [PNG](docs/images/drawings/01%20Сборка.png). To create a CDW file, [use the Python script to generate the sheet with KOMPAS-3D](scripts/README.en.md#sheet-01).
 
 ## License
 
-© KillmeNull · [CC BY-NC-SA 4.0](LICENSE.md). The model, drawings, images, documentation and scripts are available for noncommercial use with attribution. Indicate changes and share adaptations under the same terms.
+© KillmeNull · [CC BY-NC-SA 4.0](LICENSE.md)
+
+The model, drawings, illustrations, documentation and scripts are available for noncommercial use. When sharing them, credit the author and link to the project and license. If you make changes, describe them and share your version under the same terms.
 
 This is an independent project. Raspberry Pi and Quectel are trademarks of their respective owners.
