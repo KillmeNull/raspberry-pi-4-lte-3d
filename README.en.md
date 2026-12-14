@@ -24,41 +24,18 @@ The model was built in KOMPAS-3D v25 Home. To change dimensions and rebuild the 
 
 ## Measurements and drawings
 
-**[MEASUREMENTS.md — how the model was built](docs/MEASUREMENTS.md)**
+The drawings show the complete assembly and its main components. For dimensions, component coordinates and the full process from measuring the hardware to building the model, see **[MEASUREMENTS.md](docs/MEASUREMENTS.md)**. Look up individual dimensions in the [tables by component](docs/MEASUREMENTS.md#measurement-tables).
 
-The guide covers the entire process from measurements and photographs of the device to the finished assembly and drawings. It explains how the measurements were used to position components, how Python scripts built the model in KOMPAS-3D and how the author checked each part against the original hardware.
-
-### Key dimensions
-
-| Feature | Model dimension |
-|---|---:|
-| **Assembly (length × width × height)** | **98 × 58.4 × 35.1 mm** |
-| Each board (length × width) | 85 × 56 mm |
-| Mounting hole spacing along the length and width | 58 × 49 mm |
-| M2.5 standoff length between boards | 16.6 mm |
-| Clearance between the CPU heatsink and fan | 1.1 mm |
-
-![View from the micro-HDMI side with the SMA connector on the left, Raspberry Pi ports on the right and a loop of fan wires above the 4G board.](docs/images/renders/рендер_сбоку_HDMI.png)
-
-*View from the micro-HDMI side. The SMA antenna connectors extend 10 mm past one end of the board. The USB and Ethernet ports extend 3 mm past the other.*
-
-### Drawings and measurements by component
-
-The [measurement tables](docs/MEASUREMENTS.md#assembly) list the dimensions and coordinates of the components on both boards. The [coordinate diagram](docs/MEASUREMENTS.md#coordinates) shows which edges to measure distances from and which surfaces to use as height references.
-
-| Sheet | PDF drawing | Measurements |
+| Material | What's included | Where to find it |
 |---|---|---|
-| 01 | [Assembly](export/drawings/01%20Сборка.pdf) | [Overall dimensions and heights](docs/MEASUREMENTS.md#assembly) |
-| 02 | [Raspberry Pi 4](export/drawings/02%20Raspberry%20Pi%204.pdf) | [Connectors and heatsinks](docs/MEASUREMENTS.md#raspberry-pi-4) |
-| 03 | [Expansion board outline](export/drawings/03%20Плата%20расширения%20-%20контур.pdf) | [Mounting holes and standoffs](docs/MEASUREMENTS.md#mounting) |
-| 04 | [Expansion board, top](export/drawings/04%20Плата%20расширения%20-%20детали%20сверху.pdf) | [Connectors and buttons](docs/MEASUREMENTS.md#top-side), [Quectel module](docs/MEASUREMENTS.md#quectel-ep06-e) |
-| 05 | [Expansion board, underside](export/drawings/05%20Плата%20расширения%20-%20детали%20снизу.pdf) | [Fan and wiring](docs/MEASUREMENTS.md#underside) |
-
-### Drawing source files
-
-[Native KOMPAS-3D drawings (CDW)](cad/чертежи/) are available for sheets 02–05.
-
-Sheet 01 is available as a [PDF](export/drawings/01%20Сборка.pdf) or [PNG](docs/images/drawings/01%20Сборка.png). To create a CDW file, [use the Python script to generate the sheet with KOMPAS-3D](scripts/README.en.md#sheet-01).
+| PDF drawings | Drawings of the assembly, Raspberry Pi and 4G board for viewing or printing. | [export/drawings/](export/drawings/) |
+| PNG drawings | Images of the same drawings for quick viewing in a browser. | [docs/images/drawings/](docs/images/drawings/) |
+| Renders | Views of the assembly and individual boards from different angles. | [docs/images/renders/](docs/images/renders/) |
+| Coordinate diagram | Shows which edges and surfaces to measure from. | [Diagram and explanation](docs/MEASUREMENTS.md#coordinates) |
+| Photos | Photographs of the assembled hardware, individual boards and LTE module. | [docs/photos/](docs/photos/) |
+| KOMPAS-3D assembly | The main A3D file for opening the complete assembly. | [cad/](cad/) |
+| Part models | Source files for the boards, LTE module, SMA connector and fasteners. | [cad/детали/](cad/детали/) |
+| Drawing source files | Editable drawings of the Raspberry Pi and 4G board in CDW format. | [cad/чертежи/](cad/чертежи/) |
 
 ## License
 

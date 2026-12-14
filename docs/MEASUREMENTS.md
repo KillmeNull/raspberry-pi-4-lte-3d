@@ -40,6 +40,8 @@ Assembly heights start at the underside of the Pi PCB. Component heights start a
 
 [![01. Overall dimensions and assembly heights](images/drawings/01%20Сборка.png)](../export/drawings/01%20Сборка.pdf)
 
+<a name="measurement-tables"></a>
+
 | Feature | Dimension or height | Source |
 |---|---:|---|
 | Each PCB | 1.5 (measured 1.45 … 1.5) | M |
